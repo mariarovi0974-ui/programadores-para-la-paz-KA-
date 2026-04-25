@@ -1,0 +1,8 @@
+5:  LA ACTIVIDAD PRACTICA DE ALGORITMIA ESCRIBE UN ALGORISMO DE MINIMO 6 PASO PARA EXPLICAR 
+1: Buscar la información en diferentes fuentes.
+2: Revisar quién es el autor o la página que publica.
+3: Verificar la fecha de publicación.
+4: Comparar la información con otras fuentes confiables.
+5: Confirmar que la noticia no sea falsa (fake news).
+6: Analizar si el contenido es objetivo y tiene evidencias.
+7: Compartir solo si la información es verificada
